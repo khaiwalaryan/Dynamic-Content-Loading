@@ -1,0 +1,149 @@
+:root {
+  --bg: #f6f4ef;
+  --card: #fffdf8;
+  --ink: #27251f;
+  --muted: #6d6758;
+  --accent: #0d6b5f;
+  --accent-dark: #0a5148;
+  --line: #ded7c8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 20%, #ece6d9 0 18%, transparent 19%),
+    radial-gradient(circle at 90% 80%, #efe9dd 0 20%, transparent 21%),
+    var(--bg);
+  min-height: 100vh;
+}
+
+.page {
+  width: min(900px, 92vw);
+  margin: 2rem auto 3rem;
+}
+
+.hero {
+  padding: 2rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(120deg, #fbf8f2, #f6f1e6);
+}
+
+.eyebrow {
+  margin: 0;
+  font-family: "Trebuchet MS", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+h1 {
+  margin: 0.4rem 0;
+  font-size: clamp(1.8rem, 2.4vw + 1rem, 3rem);
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.controls {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.controls label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 0.9rem;
+}
+
+.search-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.68rem 0.8rem;
+  background: #fff;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.68rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+.status {
+  margin: 1rem 0;
+  color: var(--muted);
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 0.92rem;
+}
+
+.content-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  padding: 1rem;
+}
+
+.card h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.3rem;
+}
+
+.card p {
+  margin: 0.25rem 0;
+  color: #39362d;
+  line-height: 1.5;
+}
+
+.card .meta {
+  color: var(--muted);
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 0.85rem;
+}
+
+.load-more {
+  margin-top: 1rem;
+  width: 100%;
+}
+
+@media (max-width: 620px) {
+  .search-row {
+    grid-template-columns: 1fr;
+  }
+}
